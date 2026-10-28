@@ -6,10 +6,13 @@
     "expo": "~57.0.31",
     "expo-status-bar": "~57.0.1",
     "react": "19.2.3",
-    "react-native": "0.86.3"
+    "react-native": "0.86.3",
+    "styled-components": "^6.6.0"
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
+    "@types/styled-components": "^5.1.36",
+    "@types/styled-components-react-native": "^5.2.5",
     "typescript": "~6.0.3"
   },
   "scripts": {
