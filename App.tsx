@@ -6,7 +6,7 @@ import {
   Roboto_700Bold,
   useFonts,
 } from "@expo-google-fonts/roboto";
-import { ActivityIndicator, StatusBar } from "react-native";
+import { StatusBar } from "react-native";
 
 import { Loading } from "@components/Loading";
 
