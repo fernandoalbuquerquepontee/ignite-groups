@@ -1,6 +1,6 @@
 import { Groups } from "@screens/Groups";
 import theme from "./src/theme/index";
-import { ThemeProvider } from "styled-components";
+import { ThemeProvider } from "styled-components/native";
 import {
   Roboto_400Regular,
   Roboto_700Bold,
